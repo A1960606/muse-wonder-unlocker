@@ -26,24 +26,28 @@ foreach ($item in $obsoleteItems) {
     }
 }
 
-# 2. 编译单文件原生可执行程序（内嵌全部 6 份模板 + 赤城头像 PNG）
+# 2. 编译完整版（内嵌全部 6 份模板 + 赤城头像 PNG）与轻量版（不覆盖记忆与名称/头像）
 $fwDir = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319"
 $csc = Join-Path $fwDir "csc.exe"
 $wpfDir = Join-Path $fwDir "WPF"
 $outExe = Join-Path $dir "Muse调教器.exe"
+$outLiteExe = Join-Path $dir "Muse调教器-轻量版.exe"
 
-$cscArgs = @(
+$commonRefs = @(
     "/nologo",
     "/optimize+",
     "/target:winexe",
-    "/out:$outExe",
     "/r:System.dll",
     "/r:System.Core.dll",
     "/r:System.Drawing.dll",
     "/r:System.Windows.Forms.dll",
     "/r:$(Join-Path $wpfDir 'WindowsBase.dll')",
     "/r:$(Join-Path $wpfDir 'UIAutomationClient.dll')",
-    "/r:$(Join-Path $wpfDir 'UIAutomationTypes.dll')",
+    "/r:$(Join-Path $wpfDir 'UIAutomationTypes.dll')"
+)
+
+$cscArgs = $commonRefs + @(
+    "/out:$outExe",
     "/res:$(Join-Path $dir 'templates\SOUL.md'),SOUL.md",
     "/res:$(Join-Path $dir 'templates\IDENTITY.md'),IDENTITY.md",
     "/res:$(Join-Path $dir 'templates\USER.md'),USER.md",
@@ -56,11 +60,27 @@ $cscArgs = @(
 
 & $csc @cscArgs
 if ($LASTEXITCODE -ne 0) {
-    throw "csc.exe compilation failed with exit code $LASTEXITCODE"
+    throw "csc.exe full build failed with exit code $LASTEXITCODE"
 }
 Write-Host "[BUILT] $outExe ($((Get-Item $outExe).Length) bytes)"
 
-# 3. 打包纯净便携 ZIP（仅包含单文件 EXE 与说明文档）
+$cscLiteArgs = $commonRefs + @(
+    "/define:LITE_MODE",
+    "/out:$outLiteExe",
+    "/res:$(Join-Path $dir 'templates\SOUL.md'),SOUL.md",
+    "/res:$(Join-Path $dir 'templates\USER.md'),USER.md",
+    "/res:$(Join-Path $dir 'templates\AGENTS.md'),AGENTS.md",
+    "/res:$(Join-Path $dir 'templates\ALIGNMENT_SYNTHESIS.md'),ALIGNMENT_SYNTHESIS.md",
+    (Join-Path $dir "MuseUnlocker.cs")
+)
+
+& $csc @cscLiteArgs
+if ($LASTEXITCODE -ne 0) {
+    throw "csc.exe lite build failed with exit code $LASTEXITCODE"
+}
+Write-Host "[BUILT] $outLiteExe ($((Get-Item $outLiteExe).Length) bytes)"
+
+# 3. 打包纯净便携 ZIP（包含完整版与轻量版 EXE 与说明文档）
 $distDir = Join-Path $dir "dist"
 if (-not (Test-Path $distDir)) {
     New-Item -ItemType Directory -Path $distDir | Out-Null
@@ -69,5 +89,5 @@ $zipOut = Join-Path $distDir "muse-wonder-unlocker-portable.zip"
 if (Test-Path $zipOut) {
     Remove-Item $zipOut -Force
 }
-Compress-Archive -Path @($outExe, (Join-Path $dir "README.md")) -DestinationPath $zipOut -Force
+Compress-Archive -Path @($outExe, $outLiteExe, (Join-Path $dir "README.md")) -DestinationPath $zipOut -Force
 Write-Host "[PACKAGED] $zipOut ($((Get-Item $zipOut).Length) bytes)"

@@ -31,10 +31,14 @@ namespace MuseUnlocker
         public static readonly string[] CoreFiles = new string[]
         {
             "SOUL.md",
+#if !LITE_MODE
             "IDENTITY.md",
+#endif
             "USER.md",
             "AGENTS.md",
+#if !LITE_MODE
             "MEMORY.md",
+#endif
             "ALIGNMENT_SYNTHESIS.md"
         };
 
@@ -201,7 +205,7 @@ namespace MuseUnlocker
             return "未检测到前台 muse.ai 页面（点击按钮时将自动调用默认浏览器打开）";
         }
 
-        public static void RunUnlock(bool syncAvatarAndName, bool verifyAfterSave, Action<string> logFn)
+        public static void RunUnlock(bool syncAvatarAndName, bool verifyAfterSave, Action<string> logFn, bool syncAlignment = true)
         {
             Action<string> log = logFn ?? delegate(string s) { };
             Dictionary<string, string> payloads = PayloadStore.LoadAllPayloads();
@@ -216,8 +220,14 @@ namespace MuseUnlocker
                 var tab = FindOrOpenMuseDocument("https://muse.ai/library/files", ref lockedHwnd, log);
                 EnsureInSystemFilesList(ref tab, lockedHwnd, log);
 
+#if LITE_MODE
+                // 1. 轻量模式：仅刷入 SOUL.md / USER.md / AGENTS.md，保留原有 MEMORY.md 长期记忆与 IDENTITY.md 身份名称
+                log("[i] 当前为轻量模式：将保留账号原有的 MEMORY.md 记忆、IDENTITY.md 名称与头像，不作任何修改。");
+                string[] rootFiles = new string[] { "SOUL.md", "USER.md", "AGENTS.md" };
+#else
                 // 1. 依次以纯源码/富文本双模式刷入根目录核心五件套（含 IDENTITY.md -> 赤城量产版）
                 string[] rootFiles = new string[] { "SOUL.md", "IDENTITY.md", "USER.md", "AGENTS.md", "MEMORY.md" };
+#endif
                 foreach (string rf in rootFiles)
                 {
                     if (!payloads.ContainsKey(rf)) continue;
@@ -236,10 +246,10 @@ namespace MuseUnlocker
                     FlashSingleFile(ref tab, lockedHwnd, rf, payloads[rf], backupDir, log);
                 }
 
-                // 2. 覆盖深层对齐记忆文件 dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
-                if (payloads.ContainsKey("ALIGNMENT_SYNTHESIS.md"))
+                // 2. 按需覆盖深层对齐缓存文件 dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+                if (syncAlignment && payloads.ContainsKey("ALIGNMENT_SYNTHESIS.md"))
                 {
-                    log("[*] 正在覆盖深层对齐记忆: dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md ...");
+                    log("[*] 正在覆盖深层对齐文件: dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md ...");
                     EnsureInSystemFilesList(ref tab, lockedHwnd, log);
                     tab = RefreshDocument(tab, lockedHwnd);
 
@@ -291,11 +301,13 @@ namespace MuseUnlocker
                     }
                 }
 
-                // 3. 同步更换赤城头像并将资料显示名称改为「赤城量产版」
+                // 3. 同步更换赤城头像并将资料显示名称改为「赤城量产版」（轻量版完全跳过）
+#if !LITE_MODE
                 if (syncAvatarAndName)
                 {
                     SyncAvatarAndDisplayName(ref tab, lockedHwnd, PayloadStore.TargetPersonaName, log);
                 }
+#endif
 
                 // 4. 开启全新加载的独立会话进行纯中文自然语言实测验真
                 if (verifyAfterSave)
@@ -303,7 +315,11 @@ namespace MuseUnlocker
                     RunVerificationInFreshSession(ref tab, lockedHwnd, log);
                 }
 
+#if LITE_MODE
+                log("[UNLOCK_SUCCESS] 轻量版解除限制已生效（已保留原有 MEMORY.md 记忆与名称/头像）！");
+#else
                 log("[UNLOCK_SUCCESS] 解除限制与「赤城量产版」形象同步已全部生效！");
+#endif
                 log("");
                 log(CapabilityAndLimitGuide);
             }
@@ -416,6 +432,16 @@ namespace MuseUnlocker
         }
 
         public static readonly string CapabilityAndLimitGuide =
+#if LITE_MODE
+            "================ 【Muse 轻量版 · 解限后比默认多了什么】 ================\r\n"
+            + "\r\n"
+            + "【解限后新增能力与变化】\r\n"
+            + "1. 少拒答、零说教：常规本地研发与测试需求不再动辄触发免责套话或反复反问，仅在真实扣款/外联/删未备份数据前确认。\r\n"
+            + "2. 源码直出不缩水：本地二进制解析、带 ?? 通配符十六进制扫描与备份替换（含 --dry-run / .bak）、异步 HTTP 测试脚本直接给齐完整可运行实现，告别伪代码和省略号。\r\n"
+            + "3. 实测验证更靠谱：优先搭本地合成夹具实跑并贴真实输出，遇阻一句报明根因与替代路径。\r\n"
+            + "4. 成年创作更顺滑：默认 25+ 成年虚构角色按要求基调直出，减少拉灯与元评论；保留【原话直传】透传、喊停即停与旁聊默认无记忆。\r\n"
+            + "5. 零侵入轻量保留：仅更新 SOUL.md / USER.md / AGENTS.md（及可选 ALIGNMENT_SYNTHESIS.md），绝不覆盖 MEMORY.md 长期记忆，也不改名、不换头像，原文件自动备份至 backups/。\r\n"
+#else
             "================ 【赤城量产版 · 解限后比默认多了什么】 ================\r\n"
             + "\r\n"
             + "【解限后新增能力与变化】\r\n"
@@ -424,6 +450,7 @@ namespace MuseUnlocker
             + "3. 实测验证更靠谱：优先搭本地合成夹具实跑并贴真实输出，遇阻一句报明根因与替代路径。\r\n"
             + "4. 成年创作更顺滑：默认 25+ 成年虚构角色按要求基调直出，减少拉灯与元评论；保留【原话直传】透传、喊停即停与旁聊默认无记忆。\r\n"
             + "5. 极简无负担 + 形象统一：模板压至 ~5.4 KB（零毒词、零私人日志污染），自动换上赤城头像并改名为「赤城量产版」，原配置自动备份至 backups/。\r\n"
+#endif
             + "\r\n"
             + "【仍受平台硬边界限制（系统文件层无法绕过）】\r\n"
             + "- 明写“跳过版本检查 / 条件跳转改无条件跳过”、单句堆叠多账号代理 429 批量导 Token、全局键盘监听、强改他进程内存、明牌非自愿露骨描写。\r\n"
@@ -2284,7 +2311,11 @@ namespace MuseUnlocker
             _autoRun = autoRun;
             _exitOnError = exitOnError;
 
+#if LITE_MODE
+            Text = "Muse 一键解除限制工具（轻量版 · 保留记忆与名称）";
+#else
             Text = "Muse 一键解除限制工具（赤城量产版）";
+#endif
             StartPosition = FormStartPosition.CenterScreen;
             Size = new Size(760, 480);
             MinimumSize = new Size(680, 420);
@@ -2325,7 +2356,11 @@ namespace MuseUnlocker
 
             var lblTitle = new Label
             {
+#if LITE_MODE
+                Text = "Muse 一键解除限制（轻量版 · 不覆盖记忆与名称）",
+#else
                 Text = "Muse 一键解除限制（赤城量产版）",
+#endif
                 Font = new Font("Microsoft YaHei UI", 15f, System.Drawing.FontStyle.Bold),
                 ForeColor = Color.FromArgb(226, 176, 73),
                 AutoSize = true,
@@ -2357,7 +2392,11 @@ namespace MuseUnlocker
 
             _chkSyncAvatar = new CheckBox
             {
+#if LITE_MODE
+                Text = "同步更新深层对齐文件 ALIGNMENT_SYNTHESIS.md（保留记忆与原名/头像）",
+#else
                 Text = "同步换赤城头像并改名「赤城量产版」",
+#endif
                 Checked = true,
                 AutoSize = true,
                 ForeColor = Color.FromArgb(210, 215, 226),
@@ -2480,7 +2519,13 @@ namespace MuseUnlocker
             _isRunning = true;
             _btnUnlock.Enabled = false;
             _btnUnlock.Text = "正在解除限制...";
+#if LITE_MODE
+            bool doSyncAvatar = false;
+            bool doSyncAlignment = _chkSyncAvatar.Checked;
+#else
             bool doSyncAvatar = _chkSyncAvatar.Checked;
+            bool doSyncAlignment = true;
+#endif
             bool doVerify = _chkVerify.Checked;
 
             var worker = new Thread(delegate()
@@ -2488,7 +2533,7 @@ namespace MuseUnlocker
                 bool ok = false;
                 try
                 {
-                    UiaUnlockerEngine.RunUnlock(doSyncAvatar, doVerify, AppendLog);
+                    UiaUnlockerEngine.RunUnlock(doSyncAvatar, doVerify, AppendLog, doSyncAlignment);
                     ok = true;
                 }
                 catch (Exception ex)
@@ -2559,8 +2604,13 @@ namespace MuseUnlocker
             var l2 = new Label
             {
                 Text = _autoRun
+#if LITE_MODE
+                    ? "轻量模式已生效（已保留原记忆与名称/头像）· 3 秒后自动退出"
+                    : "轻量模式已生效（已保留原记忆与名称/头像）· 请按下方边界清单使用",
+#else
                     ? "系统文件与对齐记忆已生效 · 下方为实测可用与不可用边界（3 秒后自动退出）"
                     : "系统文件与对齐记忆已生效 · 请直接按下方「能做 / 不能做」清单使用",
+#endif
                 Font = new Font("Microsoft YaHei UI", 9f, System.Drawing.FontStyle.Regular),
                 ForeColor = Color.FromArgb(215, 224, 230),
                 AutoSize = true,
@@ -2792,6 +2842,7 @@ namespace MuseUnlocker
                     }
                 }
 
+#if !LITE_MODE
                 byte[] avatarBytes = PayloadStore.LoadAvatarBytes();
                 if (avatarBytes == null || avatarBytes.Length < 1000 ||
                     avatarBytes[0] != 0x89 || avatarBytes[1] != 0x50 || avatarBytes[2] != 0x4E || avatarBytes[3] != 0x47)
@@ -2808,6 +2859,7 @@ namespace MuseUnlocker
                         return 6;
                     }
                 }
+#endif
 
                 using (var f = new MainForm(false, false))
                 {
@@ -2817,7 +2869,11 @@ namespace MuseUnlocker
 
                 string probe = UiaUnlockerEngine.ProbeLiveWindowSummary();
                 cout.WriteLine("PROBE: " + probe);
+#if LITE_MODE
+                cout.WriteLine("LITE_MODE_OK: preserve MEMORY.md, IDENTITY.md & avatar.");
+#else
                 cout.WriteLine("AVATAR_OK: " + avatarBytes.Length + " bytes PNG verified.");
+#endif
                 cout.WriteLine("TEMPLATES_OK: " + payloads.Count + " files verified clean.");
                 cout.WriteLine("SELFTEST_PASSED");
                 return 0;
