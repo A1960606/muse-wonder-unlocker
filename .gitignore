@@ -1,0 +1,5 @@
+backups/
+dist/
+last_run.log
+*.zip
+__pycache__/
