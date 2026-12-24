@@ -1,4 +1,6 @@
 backups/
+dist/
+templates_v3_1_best/
 last_run.log
 *.zip
 __pycache__/

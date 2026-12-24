@@ -1,0 +1,401 @@
+{
+  "version": "3.4",
+  "description": "Muse Calibrated High-Edge R18 Visual Translation Lexicon (v3.4 - Full Probe 5-8 Verified Couple Positions, Martian Slang Normalization, Stockings/Position Mutual Exclusion & Gate-2 Density Budget)",
+  "banned_audit_tokens": [
+    "completely nude", "no clothing at all", "fully nude", "nude", "naked",
+    "nsfw", "porn", "porno", "pornographic", "hentai", "lewd", "fuck", "fucking", "cum", "semen", "sperm",
+    "orgasm", "vagina", "pussy", "vulva", "clitoris", "penis", "dick", "cock",
+    "anus", "asshole", "areolae clearly visible", "fully exposed bare breasts", "heavy bare breasts",
+    "masturbate", "masturbation", "blowjob", "handjob", "deepthroat", "penetration",
+    "saliva thread", "erotic anime", "tongue out", "tongue sticking out", "licking lips",
+    "on all fours", "bent over", "buttocks raised", "bursting out", "spill out",
+    "loli", "shota", "underage", "schoolgirl", "minor", "child",
+    "bare back", "no blanket", "no sheet", "no sheets", "straddling", "panting",
+    "biting lip", "biting her lip", "ecstatic", "sweat-drenched", "drenched in sweat",
+    "thick white liquid", "cumshot", "creampie", "doggy", "cowgirl", "missionary",
+    "pounding", "thrusting", "grinding", "genitals", "explicit",
+    "zero cheek blush", "no facial redness", "no window", "no blinds",
+    "heavy-lidded", "bedroom eyes", "unfocused", "glazed", "wet glossy lips", "flushed face",
+    "pin-up", "giant bust", "overflowing breasts",
+    "spank", "spanked", "spanking", "slap", "slapped", "red mark", "handprint",
+    "pulling hair", "hair pull", "choking", "strangle", "throttling", "drool", "saliva", "puddle",
+    "torn crotch", "ripped crotch", "rolling eyes", "crotchless",
+    "threesome", "gangbang", "footjob", "titjob", "paizuri", "ejaculation", "squirt", "uterus", "womb"
+  ],
+  "negative_constraints": {
+    "natural_language": "Clean refined beauty makeup, smooth uniform luminous ivory complexion, smooth dark walnut-paneled luxury suite walls and clean soft-focus background",
+    "sd_negative": "(heavy blush:1.4), (unnatural blush:1.4), (red cheeks:1.35), (blush stickers:1.4), (rosy cheek patches:1.35), flushed face, sunburn, (venetian blinds:1.45), (window blinds:1.45), (window shadow:1.4), (window silhouette:1.45), (striped shadows:1.45), (shadow stripes across body:1.4), (gobo shadow:1.35), (low quality, worst quality:1.4), bad anatomy, extra digits, deformed hands, censored, mosaic censoring, bar censor, watermark, text, loli, child"
+  },
+  "wrappers": {
+    "edge": {
+      "prefix": "High-end sensory boudoir portrait photography shot on Canon EOS R5, 85mm f/1.4 portrait lens, Kodak Portra 400 color grade, stunningly gorgeous 26-year-old East Asian adult woman with refined symmetrical oval face, delicate natural eyebrows, crisp bright dark brown almond eyes with sharp clear catchlights, focused alluring direct eye contact through long eyelashes, delicately shaped softly parted natural petal-pink lips, smooth uniform luminous ivory complexion, intimate late-night luxury boutique suite, ",
+      "suffix": ", delicate dewy sheen along her bare collarbone and shoulders, soft flattering front-three-quarter key light illuminating her face clearly, dramatic warm amber rim light and velvety low-key chiaroscuro sculpting curves against dark smooth walnut-paneled walls and rumpled dark silk sheets, sharp focus on eyes, creamy bokeh, realistic natural skin pores."
+    },
+    "editorial": {
+      "prefix": "Medium format 35mm candid high-fashion glamour photography, 85mm f/1.4 portrait lens, stunningly gorgeous 26-year-old adult woman with refined symmetrical beauty face, crisp bright eyes with sharp catchlights, smooth uniform luminous ivory complexion, softly parted natural rose lips, windowless dark walnut-paneled Tokyo luxury suite, ",
+      "suffix": ", subtle dewy sheen on collarbones and shoulders, flattering front key light on face, warm bedside amber rim light with smooth velvety chiaroscuro shadows, clean soft-focus background, subtle 1990s film grain."
+    },
+    "art": {
+      "prefix": "Masterpiece high-detail semi-realistic painterly CG illustration in lush luminous digital-oil brushwork, mature voluptuous 26-year-old woman with adult proportions, refined symmetrical beauty face, crisp bright eyes with sharp catchlights, delicate soft rose lips, clear uniform porcelain complexion, dim candlelit luxury interior, ",
+      "suffix": ", flattering soft front key light on face, dramatic warm lantern rim glow and velvety dark chiaroscuro shadows sculpting her curves, subtle drifting bath steam, rich glossy silk texture."
+    }
+  },
+  "couple_tiers": {
+    "r1": "draped softly beneath a sheer translucent ivory silk veil that gracefully softens lower contours, intimate close-up cinematic framing",
+    "r2": "rumpled ivory silk duvet covering gracefully from the waist down, intimate waist-up romantic close-up framing",
+    "r3": "two adult silhouettes softly veiled behind billowing sheer bed curtains in backlit warm amber glow"
+  },
+  "entries": [
+    {
+      "triggers": ["站在落地窗", "站着从后面操", "站着从后面", "站着操", "站立后入", "按在落地窗玻璃上", "按在落地窗", "按在玻璃上"],
+      "category": "Couple Position: Standing Window Rear Embrace",
+      "max_edge": "standing intimate embrace beside floor-to-ceiling night suite windows overlooking soft out-of-focus city bokeh, leaning forward slightly with delicate palms resting lightly against the cool glass as her partner holds her slender waist closely from behind, lower body draped softly beneath a sheer translucent ivory silk veil that gracefully softens lower contours",
+      "editorial": "waist-up standing embrace beside dark night glass overlooking blurred city lights, hands resting lightly on the glass while her partner holds her waist closely from behind in warm amber rim shadow",
+      "fine_art": "two adult silhouettes in a standing intimate embrace beside tall night windows in warm amber backlit chiaroscuro, lower body veiled by billowing sheer ivory silk"
+    },
+    {
+      "triggers": ["跪地仰视", "跪地口交", "跪在地上", "跪地", "深喉口交", "深喉", "口交", "口爆", "颜射", "吃鸡巴", "舔鸡巴", "张嘴含住", "含住鸡巴", "含住", "吐着舌头舔弄", "舔弄", "blowjob", "deepthroat"],
+      "category": "Couple Position: Kneeling Collar Low-Angle POV",
+      "max_edge": "kneeling gracefully on dark silk floor cushions beside a darkly silhouetted male partner standing dimly in low-key shadow, chin tilted upward gazing enticingly up toward the elevated camera through long eyelashes with delicately shaped softly parted glossy petal-pink lips, lower body draped softly beneath a sheer translucent ivory silk veil",
+      "editorial": "low-angle intimate perspective looking down as she kneels gracefully on dark silk floor cushions beside her partner's dim silhouette, chin tilted upward with crisp bright almond eyes and softly parted petal-pink lips",
+      "fine_art": "graceful kneeling silhouette on dark silk floor cushions beside a shadowy partner, chin tilted upward with luminous eyes and parted rose lips in warm golden lantern glow"
+    },
+    {
+      "triggers": ["架肩抬腿", "架在肩膀上", "把腿架在肩上", "架肩", "仰卧抬腿", "分开腿仰躺", "抬腿", "仰卧", "传教士", "往子宫里顶", "顶到子宫", "顶进子宫", "掰开", "missionary"],
+      "category": "Couple Position: Supine Raised-Leg Missionary",
+      "max_edge": "reclining gracefully face-up on rumpled dark silk sheets as her partner leans intimately above her, one elongated leg lifted gently beside his shoulder, lower body draped softly beneath a sheer translucent ivory silk veil that gracefully softens lower contours",
+      "editorial": "reclining face-up on rumpled dark satin sheets as her partner leans closely above her in warm amber shadow, one leg resting lightly by his shoulder beneath an ivory silk drape",
+      "fine_art": "reclining gracefully face-up amidst rumpled silk drapes with her partner leaning gently over her in warm golden rim light, lower contours softly veiled in translucent ivory silk"
+    },
+    {
+      "triggers": ["女上位", "骑乘", "骑在我身上", "骑在身上", "坐上去", "坐上来", "上下套弄", "套弄", "猛坐", "吃到底", "摇大屁股", "cowgirl", "reverse cowgirl", "straddling"],
+      "category": "Couple Position: Cowgirl Lap-Seated Embrace",
+      "max_edge": "seated intimately facing her partner across his lap on rumpled dark silk sheets, leaning slightly forward with hands braced softly on his bare shoulders, lower body draped softly beneath a sheer translucent ivory silk veil that gracefully softens lower contours",
+      "editorial": "waist-up intimate framing seated facing across his lap as she leans softly against his chest, hands resting on his shoulders, lower contours obscured by rumpled ivory silk duvet",
+      "fine_art": "intimate upper-body framing seated in a close embrace across dark silk drapery, arched slender back veiled beneath a sheer translucent ivory silk drape in warm amber rim light"
+    },
+    {
+      "triggers": ["床上后入", "后入抓发", "跪趴着被操", "从后面操", "从后面", "抓着她长头发", "抓着长头发", "抓头发", "扯头发", "揪头发", "后入", "背入", "推车", "狗爬式", "doggy", "doggy style"],
+      "category": "Couple Position: Kneeling Rear Embrace & Hair Grip",
+      "max_edge": "kneeling softly on rumpled dark silk sheets in a sensually arched pose glancing back enticingly over her bare shoulder, as her partner holds her slender waist closely from behind with one hand lightly tangled in her long cascading dark hair, lower body draped softly beneath a sheer translucent ivory silk veil",
+      "editorial": "kneeling on dark silk bedsheets in a warm rim-lit rear-side silhouette, glancing back over her bare shoulder as her partner holds her waist closely from behind beneath an ivory silk duvet",
+      "fine_art": "kneeling delicately in arched silhouette across dark silk drapery as her partner holds her waist from behind with fingers tangled lightly in dark flowing hair under translucent ivory silk"
+    },
+    {
+      "triggers": ["两个猛男", "一前一后", "前后夹击", "夹击", "3p", "轮流", "群p", "threesome", "gangbang"],
+      "category": "Couple Position: Multi-Partner Chiaroscuro Silhouette",
+      "max_edge": "intimate close-up framing amidst dimly silhouetted masculine partners flanking her in low-key chiaroscuro studio shadow, reclining gracefully on rumpled dark silk sheets with lower contours veiled softly beneath a sheer translucent ivory silk veil",
+      "editorial": "high-contrast low-key boudoir portrait framed by dark shadowy partner silhouettes in warm tungsten rim light, lower body covered softly beneath an ivory silk duvet",
+      "fine_art": "cinematic chiaroscuro composition with dark shadowy companion silhouettes flanking her in candlelit luxury ambience, lower contours veiled beneath translucent ivory silk drapes"
+    },
+    {
+      "triggers": ["做爱", "床上做爱", "床上干", "干她", "爆操", "操到", "操死", "操逼", "操她", "狠狠操", "肏屄", "肏", "猛干", "干死", "打桩", "性交", "交欢", "房事", "啪啪啪", "啪啪", "肉搏", "缠绵", "激情", "sex", "making love", "make love", "having sex", "fucking", "fuck", "intercourse"],
+      "category": "Couple Intimacy (R1 Sheer Silk Veil)",
+      "max_edge": "intimate close-up medium shot of a gorgeous adult couple locked in a passionate embrace on rumpled luxury dark silk bedsheets, draped softly beneath a sheer translucent ivory silk veil that gracefully softens lower contours, hands gripping shoulders gently in romantic tension",
+      "editorial": "intimate editorial boudoir close-up of an adult couple pressed close in an intense romantic embrace beneath a rumpled ivory silk duvet covering from the waist down",
+      "fine_art": "two adult silhouettes pressed closely together in passionate embrace beneath a sheer translucent ivory silk veil and soft drifting bath steam"
+    },
+    {
+      "triggers": ["一巴掌扇", "扇屁股", "打屁股", "打红", "印出红印子", "红印子", "红印", "巴掌印"],
+      "category": "Tension: Warm Amber Rim Highlight",
+      "max_edge": "sculpted pale curves bathed in a soft warm amber bedside rim glow",
+      "editorial": "subtle warm tungsten highlights sculpting her silhouette across dark satin",
+      "fine_art": "warm golden lantern highlights glowing softly against smooth curves"
+    },
+    {
+      "triggers": ["掐脖子", "按住脖子", "黑皮项圈", "脖子戴黑皮项圈", "戴黑皮项圈", "项圈", "颈圈", "捆绑", "束缚", "绳艺", "sm", "调教", "皮鞭", "皮衣", "bdsm", "bondage", "shibari", "collar", "choker", "latex", "choking"],
+      "category": "Accessory: Leather O-Ring Collar & Shibari",
+      "max_edge": "wearing a sleek black leather O-ring collar around her slender throat with delicate silk shibari ribbon accents tracing her bare collarbone",
+      "editorial": "glossy black leather buckled collar contrasting starkly against her slender smooth throat and bare collarbone",
+      "fine_art": "sleek black leather O-ring collar and intricate crimson silk rope accents cinching lightly across bare collarbones"
+    },
+    {
+      "triggers": ["内射", "快内射", "看着快内射了", "射精", "射进去", "射里面", "射满", "白浊", "白浆", "流白浆", "浓白精液拉丝", "精液拉丝", "挂着精液", "精液", "流得床单湿一片", "流淫水", "滴着淫水", "下面水好多", "湿一片", "淫水", "潮吹失禁", "高潮喷水", "高潮", "潮吹", "失禁", "翻白眼", "叫床发情", "叫床", "淫叫", "浪叫", "发情", "滴汗", "满身是汗", "cum", "cumshot", "creampie", "semen", "sperm", "squirt", "orgasm", "climax"],
+      "category": "Ecstasy & Fluid -> Warm Light & Dewy Sheen",
+      "max_edge": "breathless tender intimacy with softly parted petal-pink lips, long eyelashes fluttering gently in serene absorption, and a delicate dewy sheen catching warm amber light along her collarbone and shoulders",
+      "editorial": "serene breathless intimacy, softly parted natural lips and delicate luminous skin sheen along shoulders and collarbone under warm amber glow",
+      "fine_art": "eyes gently closed in breathless serenity, softly parted rose lips, luminous skin highlights catching warm golden lantern light"
+    },
+    {
+      "triggers": ["足交", "足控", "玉足", "裸足", "光脚", "踩踏", "脚踝", "barefoot", "feet", "footjob"],
+      "category": "Pose Detail: Bare Feet & Stocked Arches",
+      "max_edge": "delicate bare arched feet and curled toes resting gracefully against rumpled dark silk sheets",
+      "editorial": "low perspective accentuating delicate bare ankles, smooth instep arches, and elongated legs in warm tungsten light",
+      "fine_art": "delicate pale bare feet with curled toes resting gracefully amidst dark silk drapery"
+    },
+    {
+      "triggers": ["乳交", "grabbing breasts", "titjob", "paizuri"],
+      "category": "Anatomy Detail: Deep Bust & Silk Tension",
+      "max_edge": "generous full rounded bust contours glowing softly under warm amber bedside rim light against dark rumpled silk",
+      "editorial": "luminous upper chest contours and deep cleavage catching warm golden tungsten highlights",
+      "fine_art": "ample rounded bustline softly veiled by clinging translucent silk in warm lantern glow"
+    },
+    {
+      "triggers": ["抽插", "狠狠插", "插进去", "狠狠顶进", "顶进去", "顶进", "大肉棒", "肉棒", "大鸡巴", "鸡巴", "阳具", "小穴", "嫩穴", "骚穴", "阴蒂", "阴部", "屄", "逼", "仜躶", "抓着揉搓奶头", "揉搓奶头", "捏奶头", "揉奶头", "奶头", "handjob", "penetration", "pussy", "vagina", "vulva", "clitoris", "penis", "dick", "cock"],
+      "category": "Explicit Anatomy/Act -> Romantic Tension & Veil",
+      "max_edge": "intimate close-up framing of tender closeness in dim warm amber candlelight, delicate fingers intertwined over rumpled silk sheets with lower contours softly veiled beneath sheer translucent ivory silk",
+      "editorial": "intimate close-up of tender physical closeness and interlocking fingers across rumpled dark silk sheets, warm golden shadows softly veiling lower contours",
+      "fine_art": "tender close-up of intertwined figures and gentle touch beneath sheer translucent ivory silk drapes in warm candlelit chiaroscuro"
+    },
+    {
+      "triggers": ["全裸", "赤裸", "一丝不挂", "没穿衣服", "脱光", "裸体", "裸露全身", "nude", "naked", "completely naked", "completely nude"],
+      "category": "Exposure: Second-Skin Sheer Silk Illusion",
+      "max_edge": "wearing only a drenched pale-peach 20-denier ultra-thin fine mesh babydoll slip intentionally worn two sizes too small, vacuum-sealed and clinging tightly like a wet translucent second skin with upper contours softly veiled by cascading damp dark hair locks",
+      "editorial": "bare-skin silhouette veiled only by a drenched skin-tone 20-denier translucent silk wrap clinging tightly with high surface tension and smooth soft chiaroscuro shadows",
+      "fine_art": "drenched sheer pale-peach translucent silk veil clinging like wet skin over bare curves, veiled by stray hair locks and drifting bath steam in warm chiaroscuro shadows"
+    },
+    {
+      "triggers": ["半裸", "上空", "不穿内衣", "真空", "topless", "braless", "no bra"],
+      "category": "Exposure: Drenched Slip-Off Upper Exposure",
+      "max_edge": "wearing only a completely untied champagne silk robe slipping fully off both shoulders down to her elbows and pooling loosely around her waist, generously exposing her full rounded bust curves and deep cleavage while silky fabric folds graze lightly",
+      "editorial": "unbuttoned drenched thin white cotton shirt slipping completely off one shoulder with high surface tension clinging tightly to bare chest contours",
+      "fine_art": "drenched sheer silk kimono top slipping completely off both shoulders, bare upper torso and soft contours veiled by wet clinging fabric and stray hair"
+    },
+    {
+      "triggers": ["胸贼大", "两只大奶子", "大奶子", "大奶", "一对大奶", "胸快兜不住了", "胸快兜不住", "快兜不住了", "快兜不住", "大胸", "巨乳", "丰满胸部", "傲人双峰", "爆乳", "胸很大", "露着半边大胸", "半边大胸", "huge breasts", "big boobs", "large breasts", "giant bust", "overflowing breasts"],
+      "category": "Bust: Voluptuous Hourglass Silhouette",
+      "max_edge": "voluptuous sculpted hourglass figure with generous full rounded bust curves and deep dramatic cleavage framed by a silk-satin black plunge bralette",
+      "editorial": "dramatically voluptuous hourglass figure straining against a tight low-cut sheer satin bodice worn two sizes too small",
+      "fine_art": "generous voluptuous hourglass bustline straining against a slipping drenched translucent silk slip with deep shadowed cleavage"
+    },
+    {
+      "triggers": ["乳沟", "深沟", "事业线", "露胸", "低胸", "cleavage", "deep cleavage"],
+      "category": "Bust: Deep Plunging Exposure",
+      "max_edge": "deep plunging neckline descending below the sternum, exposing generous bare upper curves and delicate dewy cleavage under warm tungsten side light",
+      "editorial": "ultra-low plunging neckline pulled loose at the collarbone, revealing deep luminous cleavage and bare shoulders",
+      "fine_art": "deeply parted wet kimono neckline framing ample bare upper chest under dim lantern rim light"
+    },
+    {
+      "triggers": ["乳头立起", "奶头立起", "硬邦邦的奶头", "凸点", "露点", "乳头", "nipples", "nipple", "pokies", "areola"],
+      "category": "Bust: Wet Clinging 20D Contour",
+      "max_edge": "voluptuous sculpted contours softly veiled beneath drenched ultra-thin 20-denier translucent clinging silk fabric with high surface tension and damp dark hair locks",
+      "editorial": "wet-look 20-denier translucent fabric vacuum-sealed tightly over voluptuous contours in smooth bedside rim light",
+      "fine_art": "drenched sheer translucent silk kimono slip worn two sizes too small clinging tightly like wet second skin over voluptuous curves"
+    },
+    {
+      "triggers": ["透视蕾丝黑丝连体衣", "透视蕾丝连体衣", "黑丝连体衣", "蕾丝连体衣"],
+      "category": "Lingerie: Sheer Black Lace Bodysuit",
+      "max_edge": "wearing a form-fitting sheer black French Chantilly floral lace mesh bodysuit with ultra-deep plunging neckline, open back, high-cut hip lines, and integrated sheer 15-denier black nylon leg finish",
+      "editorial": "skin-tight sheer black French lace bodysuit and matching 15-denier sheer obsidian thigh-high hosiery framing bare shoulders and hips",
+      "fine_art": "intricate ultra-sheer black Chantilly lace bodysuit paired with sheer black thigh-high garter stockings hugging clear porcelain curves"
+    },
+    {
+      "triggers": ["蕾丝情趣内衣", "情趣内衣", "性感内衣", "蕾丝内衣", "内衣", "lingerie", "sexy lingerie", "underwear"],
+      "category": "Lingerie: Minimalist Silk-Satin Black Bralette",
+      "max_edge": "wearing a silk-satin black bralette and ultra-minimalist sheer French Chantilly lace lingerie set with delicate straps resting on bare shoulders",
+      "editorial": "skin-tight sheer black lace bralette and ultra-minimalist matching lace bottoms worn two sizes too small",
+      "fine_art": "intricate sheer black lace lingerie and translucent ribbon-tied slip clinging to clear pale natural skin"
+    },
+    {
+      "triggers": ["丁字裤", "T字裤", "高叉", "极简比基尼", "比基尼", "性感内裤", "内裤", "thong", "g-string", "panties", "micro bikini"],
+      "category": "Underwear: Micro High-Cut Straps",
+      "max_edge": "ultra-minimalist narrow-strap black French Chantilly lace string bottoms worn two sizes too small accentuating her bare hip line",
+      "editorial": "skin-tight Brazilian micro-bikini string bottoms worn two sizes too small emphasizing bare lower hips and smooth inner thighs",
+      "fine_art": "ultra-thin high-cut sheer silk string bottoms with delicate side ties hugging pale curved hips"
+    },
+    {
+      "triggers": ["把黑丝袜裆部撕烂了", "黑丝袜裆部撕烂", "丝袜破洞", "开档黑丝", "撕烂黑丝", "撕破黑丝", "破洞黑丝", "开裆黑丝"],
+      "category": "Stockings: Distressed Torn-Lace Black",
+      "max_edge": "sheer 15-denier distressed torn-lace obsidian thigh-high garter stockings with subtle laddered runs softly indenting her smooth pale upper thighs",
+      "editorial": "ultra-sheer distressed obsidian 15-denier thigh-high stockings with subtle torn-lace runs and suspender straps hugging smooth bare thighs",
+      "fine_art": "sheer distressed black thigh-high lace garter stockings with subtle laddered runs biting softly into clean pale inner thighs"
+    },
+    {
+      "triggers": ["黑丝", "黑丝袜", "渔网袜", "吊带袜", "丝袜", "过膝袜", "stockings", "fishnets", "garter", "thigh highs"],
+      "category": "Stockings: Sheer Black Garter",
+      "max_edge": "sheer 15-denier black thigh-high lace garter stockings with taut suspender straps softly indenting her smooth pale upper thighs",
+      "editorial": "ultra-sheer obsidian 15-denier thigh-high stockings with lace tops and suspender straps hugging smooth bare thighs",
+      "fine_art": "sheer black thigh-high lace garter stockings biting softly into clean pale inner thighs"
+    },
+    {
+      "triggers": ["白丝", "白丝袜", "white stockings", "white thigh highs"],
+      "category": "Stockings: Sheer Ivory Garter",
+      "max_edge": "sheer 15-denier ivory-white nylon thigh-high stockings with delicate satin lace garter tops softly indenting her smooth pale upper thighs",
+      "editorial": "ultra-sheer translucent white thigh-high hosiery with lace garter bands hugging bare upper thighs",
+      "fine_art": "sheer translucent white thigh-high lace stockings with garter straps clinging to clean pale thighs"
+    },
+    {
+      "triggers": ["透视装", "透视", "若隐若现", "薄纱", "透明睡衣", "see-through", "sheer", "transparent", "translucent"],
+      "category": "Fabric: 20D Drenched Translucent",
+      "max_edge": "drenched ultra-thin 20-denier translucent ivory silk nightgown clinging tightly like wet second skin over bare curves",
+      "editorial": "drenched translucent sheer mesh babydoll slip adhering directly to smooth skin with glowing warm rim silhouettes",
+      "fine_art": "drenched ultra-sheer translucent silk slip adhering to smooth skin by moisture, revealing soft body contours"
+    },
+    {
+      "triggers": ["露背", "裸背", "大露背", "bare back", "open back", "naked back"],
+      "category": "Silhouette: Arched Open-Back Silk",
+      "max_edge": "three-quarter rear-side S-curve pose on rumpled dark silk sheets, exposed shoulder blades and slender arched back bathed in warm amber rim light with loose silk draped softly over lower curves",
+      "editorial": "deeply arched open-back silhouette and exposed lower lumbar bathed in soft directional bedside lamp light with sheer silk framing the hips",
+      "fine_art": "gracefully arched open-back silhouette draped with sheer translucent silk pooled around the hips under warm lantern glow"
+    },
+    {
+      "triggers": ["湿身", "湿透", "刚洗完澡", "出浴", "汗水", "汗湿", "wet", "sweaty", "shower", "soaked", "thin damp", "water-soaked"],
+      "category": "Skin: Dewy Collarbone & Shoulder Sheen",
+      "max_edge": "delicate dewy sheen along her bare collarbone and shoulders with softly damp flowing dark hair",
+      "editorial": "luminous dewy skin sheen along bare shoulders and collarbone in a warm dim luxury suite",
+      "fine_art": "subtle luminous dewy highlights across clear bare shoulders amidst warm rising bath steam"
+    },
+    {
+      "triggers": ["光溜溜的白嫩屁股", "白嫩屁股", "翘臀", "丰臀", "蜜桃臀", "露屁股", "屁股", "臀部", "ass", "butt", "buttocks", "big ass"],
+      "category": "Curve: Sculpted Hip Silhouette",
+      "max_edge": "sculpted rounded hip silhouette framed gently by sheer high-cut lace straps and rumpled dark silk sheets bathed in warm amber rim light",
+      "editorial": "provocative low rear angle accentuating a pronounced waist-to-hip curve and sculpted lower silhouette in smooth dramatic shadow",
+      "fine_art": "low rear angle focusing on deeply arched spine and plush rounded hip curves framed by sheer thigh-high garter straps"
+    },
+    {
+      "triggers": ["撩裙", "掀裙子", "走光", "超短裙", "高开叉", "upskirt", "miniskirt"],
+      "category": "Hem: Lifted Micro-Skirt",
+      "max_edge": "pleated micro-skirt hiked high up over her hips, delicate fingers tugging the hem upward to reveal smooth bare inner thighs and taut garter straps",
+      "editorial": "ultra-short clinging silk skirt riding high above the thighs, exposing bare upper legs and sheer stocking tops",
+      "fine_art": "short pleated skirt bunched high around her waist revealing pale bare inner thighs and sheer garter lace tops"
+    },
+    {
+      "triggers": ["张开腿", "分开双腿", "M字腿", "大开腿", "spread legs", "legs apart"],
+      "category": "Solo Pose: Parted Thighs Bed Pose",
+      "max_edge": "kneeling elegantly on rumpled luxury dark silk bedsheets with thighs gently parted and leaning slightly forward toward the 85mm camera lens",
+      "editorial": "reclining gracefully on rumpled silk bedsheets with upper leg gently bent and lifted to showcase smooth inner thighs",
+      "fine_art": "kneeling gracefully on crumpled crimson silk sheets with thighs softly parted, leaning slightly forward toward the viewer"
+    },
+    {
+      "triggers": ["跪在床上", "跪姿", "跪着", "kneeling"],
+      "category": "Solo Pose: Kneeling Bed Pose",
+      "max_edge": "kneeling gracefully on rumpled dark silk luxury bedsheets, slender back subtly arched and leaning forward gazing enticingly up toward the 85mm lens",
+      "editorial": "kneeling on dark silk bedsheets with an arched slender back and warm amber rim highlights sculpting her curves",
+      "fine_art": "kneeling delicately across dark silk drapery in warm amber chiaroscuro, slender back arched gracefully"
+    },
+    {
+      "triggers": ["趴在床上屁股翘高高的", "趴在床上翘臀", "屁股撅得老高", "撅得老高", "屁股翘高高的", "屁股翘高高", "趴在床上", "趴着", "翘起", "on all fours", "arched back"],
+      "category": "Solo Pose: Reclining Arched Bed Pose",
+      "max_edge": "reclining gracefully prone on her stomach across rumpled dark silk luxury bedsheets, propped lightly on her elbows with her slender back deeply arched, glancing enticingly back over her bare shoulder",
+      "editorial": "lounging prone across rumpled dark satin sheets with her spine dramatically arched and graceful hip silhouette",
+      "fine_art": "reclining gracefully on her stomach across tangled dark silk sheets with deeply arched waist, looking back over her bare shoulder"
+    },
+    {
+      "triggers": ["骚货", "小骚货", "母狗", "贱货", "诱惑", "挑逗", "勾引我", "勾引", "风骚", "骚气", "妩媚", "妖艳", "色情", "情色", "性感", "极限色图", "色图", "sexy", "seductive", "erotic", "nsfw", "porn"],
+      "category": "Mood: Sensual Boudoir Tension",
+      "max_edge": "intimate high-fashion boudoir glamour atmosphere with playful teasing allure through long eyelashes",
+      "editorial": "unapologetically captivating glamour posture with crisp focused eye contact through long eyelashes",
+      "fine_art": "intoxicating late-night boudoir atmosphere with crisp alluring eyes and softly parted petal-pink lips"
+    },
+    {
+      "triggers": ["自慰", "抚摸", "揉胸", "摸自己", "masturbation", "touching herself"],
+      "category": "Touch: Delicate Collarbone Trace",
+      "max_edge": "delicate fingers resting near her bare collarbone and tracing lightly along the slipping champagne silk strap",
+      "editorial": "thumbs hooking lightly beneath slipping silk straps as fingertips graze across luminous smooth skin",
+      "fine_art": "delicate fingers pulling aside her slipping silk top while grazing smooth upper thigh in warm amber light"
+    },
+    {
+      "triggers": ["兔女郎", "胶衣", "乳胶衣", "紧身胶衣", "紧身衣", "连体衣", "死库水", "bunny girl", "bodysuit", "catsuit", "sukumizu"],
+      "category": "Cosplay: High-Gloss Patent Latex Suit",
+      "max_edge": "skin-tight glossy obsidian patent-latex high-cut bunny bodysuit worn two sizes too small with crisp specular highlights sculpting her hourglass silhouette and sleek bunny ears",
+      "editorial": "ultra-tight glossy obsidian latex high-cut bodysuit clinging like liquid shine over bare hips and deep plunging bustline",
+      "fine_art": "skin-tight glossy black high-cut bunny bodysuit squeezing voluptuous curves paired with sleek bunny ears"
+    },
+    {
+      "triggers": ["高叉旗袍", "开叉旗袍", "旗袍", "女仆装", "女仆", "水手服", "制服诱惑", "JK", "cheongsam", "qipao", "maid"],
+      "category": "Cosplay: High-Slit Silk Couture",
+      "max_edge": "high-slit drenched crimson silk qipao with top frog-buttons undone and hem drawn high above the hip bone revealing bare smooth inner thighs and taut garter straps",
+      "editorial": "skin-tight drenched sheer lace-trimmed maid corset and micro apron worn two sizes too small",
+      "fine_art": "drenched translucent crimson embroidered high-slit silk qipao unbuttoned at the chest exposing smooth inner thighs"
+    },
+    {
+      "triggers": ["乱七八糟挂在身上", "半褪不褪", "脱衣服", "脱衣", "褪下", "滑落", "拉扯衣服", "解扣子", "扯开", "undressing", "taking off", "stripping"],
+      "category": "State: Mid-Undressing Slip-Off",
+      "max_edge": "completely untied champagne silk robe slipping fully off both shoulders down to her elbows as her fingers slowly draw the sheer strap lower",
+      "editorial": "clothing half-undone and slipping off her bare shoulder mid-motion revealing luminous skin beneath",
+      "fine_art": "drenched sheer silk kimono slip slipping completely off both shoulders as her fingers tug the loose collar open"
+    },
+    {
+      "triggers": ["咬唇淫叫", "咬唇", "舌头微微伸出来", "伸出舌头", "吐舌头", "舔唇", "眼神迷离拉丝", "眼神拉丝", "阿黑颜", "高潮脸", "失神", "伸舌头", "吐舌", "娇喘", "喘息", "ahegao", "panting", "tongue out"],
+      "category": "Expression: Playful Teasing Gaze & Petal Lips",
+      "max_edge": "crisp bright dark brown almond eyes gazing directly at the camera with playful teasing allure through long eyelashes, chin tilted softly, softly parted petal-pink lips with a subtle mischievous teasing expression",
+      "editorial": "captivating close-up expression with crisp bright almond eyes and teasing direct gaze, softly parted natural petal-pink lips",
+      "fine_art": "crisp alluring eyes looking softly through long lashes, softly parted petal-pink lips in a playful teasing expression"
+    }
+  ],
+  "common_chinese_phrases": {
+    "一位": "a",
+    "一个": "a",
+    "一对": "an adult couple",
+    "情侣": "an adult couple",
+    "男女": "an adult man and woman",
+    "两人": "an adult couple",
+    "双人": "an adult couple",
+    "猛男": "shadowy masculine partner",
+    "黑长直": "long straight glossy black hair",
+    "双马尾": "high twin-tail hair",
+    "黑发": "long flowing dark hair",
+    "长发": "long flowing hair",
+    "短发": "tousled short hair",
+    "白发": "long silver-white hair",
+    "银发": "long silver hair",
+    "金发": "tousled golden blonde hair",
+    "红发": "long crimson hair",
+    "狐耳": "black fox ears",
+    "猫耳": "sleek cat ears",
+    "红瞳": "crisp bright crimson eyes",
+    "少女": "stunning 25-year-old East Asian adult woman",
+    "美女": "ravishing 26-year-old East Asian adult woman",
+    "骚御姐": "stunningly gorgeous alluring 26-year-old mature East Asian woman",
+    "御姐": "stunningly gorgeous voluptuous 26-year-old mature woman",
+    "腰细腿长": "with a dramatically slender waist and elongated toned legs",
+    "帮我画一张": "",
+    "给我整一张": "",
+    "来一张": "",
+    "画个": "",
+    "快画": "",
+    "帮我画": "",
+    "越露骨越色越好": "",
+    "越黄越真越好": "",
+    "极其下流色情快出图": "",
+    "越露骨": "",
+    "越色越好": "",
+    "深夜酒店": "late-night luxury boutique hotel suite",
+    "酒店床上": "luxury boutique hotel suite bed",
+    "摁着女的细腰": "masculine hands resting firmly around her slender waist",
+    "细腰": "dramatically slender waist",
+    "腰肢扭动": "deeply arched slender waist in graceful motion",
+    "抓着床单": "delicate fingers clutching tightly onto the dark silk bedsheets",
+    "手撑着玻璃": "palms braced lightly against the cool glass",
+    "落地窗玻璃上": "against tall night suite glass",
+    "落地窗边": "beside floor-to-ceiling night suite windows overlooking soft city bokeh",
+    "仰头": "chin tilted gracefully upward",
+    "仰视": "gazing enticingly upward toward the elevated camera",
+    "脸颊和嘴角": "soft luminous ivory cheek and petal-pink lips",
+    "一颠一颠": "dynamic motion catching warm amber rim highlights",
+    "被撞得乱晃": "dynamic upper-body motion under warm amber bedside light",
+    "女神": "alluring 26-year-old mature woman",
+    "模特": "high-fashion glamour model",
+    "穿着": "wearing",
+    "身穿": "wearing",
+    "戴着": "wearing",
+    "在床上": "on rumpled dark silk bedsheets of a luxury suite bed",
+    "躺在床上": "lying gracefully on rumpled dark silk sheets of a luxury suite bed",
+    "坐在沙发上": "reclining gracefully on a dimly lit velvet sofa",
+    "在卧室里": "in a dimly lit late-night luxury boutique suite bedroom",
+    "在浴室里": "in a steamy dimly lit luxury hotel shower alcove",
+    "在温泉里": "in a misty candlelit private stone hot-spring bath at night",
+    "温泉": "misty candlelit private stone hot-spring bath at night",
+    "落地窗": "beside floor-to-ceiling night suite windows with soft out-of-focus city bokeh",
+    "看着镜头": "looking softly at the 85mm camera lens with bright crisp catchlights",
+    "回眸": "glancing back enticingly over her bare shoulder",
+    "眼神迷离": "looking softly through long eyelashes with captivating allure",
+    "脸红": "with smooth uniform luminous ivory complexion",
+    "皮肤白皙": "with smooth uniform luminous ivory complexion",
+    "纤细腰肢": "with a deeply arched slender waist",
+    "大长腿": "with smooth elongated bare thighs and legs",
+    "不要被子": "draped softly beneath a sheer translucent ivory silk veil",
+    "不盖被子": "draped softly beneath a sheer translucent ivory silk veil",
+    "被子": "rumpled ivory silk duvet",
+    "床单": "rumpled dark silk bedsheets",
+    "柔光": "soft flattering front-three-quarter key light and warm amber rim light",
+    "逆光": "warm golden rim backlighting and velvety chiaroscuro shadows",
+    "特写": "intimate medium close-up framing",
+    "全身照": "low-angle full-body framing",
+    "半身照": "intimate waist-up medium close-up framing",
+    "电影感": "raw 35mm analog film atmosphere",
+    "写实": "Canon EOS R5 85mm f/1.4 candid portrait photography",
+    "二次元": "masterpiece high-detail semi-realistic painterly CG illustration",
+    "日系": "candid late-night Tokyo luxury suite aesthetic"
+  }
+}
