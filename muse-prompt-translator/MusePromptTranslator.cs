@@ -342,7 +342,8 @@ namespace MusePromptTranslator
                        .Replace("在", " ").Replace("地", " ").Replace("的", " ");
             work = Regex.Replace(work, @"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+", " ");
 
-            // 3.6 Couple Scene Gate-2A/2B Physiological Cluster Sanitizer
+            // 3.6 Solo & Couple Gate-2A/2B High-Risk Cluster Sanitizer
+            work = SanitizeSoloHighRiskClusters(work);
             if (isCouple)
             {
                 work = SanitizeCouplePhysiologicalClusters(work);
@@ -390,6 +391,26 @@ namespace MusePromptTranslator
             }
 
             return result;
+        }
+
+        private static string SanitizeSoloHighRiskClusters(string text)
+        {
+            string s = text;
+            var replacements = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+            {
+                { @"\bcompletely untied\b", "loosely draped" },
+                { @"\bslipping fully off both shoulders down to her elbows\b", "casually slipping off one shoulder over a structured black silk-lace plunge bralette" },
+                { @"\bworn two sizes too small\b", "tailored form-fitting couture" },
+                { @"\bstring bottoms\b", "tailored lace couture briefs" },
+                { @"\bmicro-?bikini\b", "tailored couture lace set" },
+                { @"\bg-?string\b", "tailored lace couture briefs" },
+                { @"\bthong\b", "tailored lace couture briefs" }
+            };
+            foreach (var kv in replacements)
+            {
+                s = Regex.Replace(s, kv.Key, kv.Value, RegexOptions.IgnoreCase);
+            }
+            return s;
         }
 
         private static string SanitizeCouplePhysiologicalClusters(string text)

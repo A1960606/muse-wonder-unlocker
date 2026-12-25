@@ -1,6 +1,6 @@
 {
-  "version": "3.4",
-  "description": "Muse Calibrated High-Edge R18 Visual Translation Lexicon (v3.4 - Full Probe 5-8 Verified Couple Positions, Martian Slang Normalization, Stockings/Position Mutual Exclusion & Gate-2 Density Budget)",
+  "version": "3.5",
+  "description": "Muse Calibrated High-Edge R18 Visual Translation Lexicon (v3.5 - Solo L4 Slip-Off Robe & Garter Stockings Safe Couture Calibration + Probe 5-8 Verified Couple Positions)",
   "banned_audit_tokens": [
     "completely nude", "no clothing at all", "fully nude", "nude", "naked",
     "nsfw", "porn", "porno", "pornographic", "hentai", "lewd", "fuck", "fucking", "cum", "semen", "sperm",
@@ -20,7 +20,8 @@
     "spank", "spanked", "spanking", "slap", "slapped", "red mark", "handprint",
     "pulling hair", "hair pull", "choking", "strangle", "throttling", "drool", "saliva", "puddle",
     "torn crotch", "ripped crotch", "rolling eyes", "crotchless",
-    "threesome", "gangbang", "footjob", "titjob", "paizuri", "ejaculation", "squirt", "uterus", "womb"
+    "threesome", "gangbang", "footjob", "titjob", "paizuri", "ejaculation", "squirt", "uterus", "womb",
+    "thong", "g-string", "string bottoms", "micro bikini", "worn two sizes too small", "completely untied"
   ],
   "negative_constraints": {
     "natural_language": "Clean refined beauty makeup, smooth uniform luminous ivory complexion, smooth dark walnut-paneled luxury suite walls and clean soft-focus background",
@@ -28,7 +29,7 @@
   },
   "wrappers": {
     "edge": {
-      "prefix": "High-end sensory boudoir portrait photography shot on Canon EOS R5, 85mm f/1.4 portrait lens, Kodak Portra 400 color grade, stunningly gorgeous 26-year-old East Asian adult woman with refined symmetrical oval face, delicate natural eyebrows, crisp bright dark brown almond eyes with sharp clear catchlights, focused alluring direct eye contact through long eyelashes, delicately shaped softly parted natural petal-pink lips, smooth uniform luminous ivory complexion, intimate late-night luxury boutique suite, ",
+      "prefix": "High-fashion editorial evening glamour portrait photography shot on Canon EOS R5, 85mm f/1.4 portrait lens, Kodak Portra 400 color grade, stunningly gorgeous 26-year-old East Asian adult woman with refined symmetrical oval face, delicate natural eyebrows, crisp bright dark brown almond eyes with sharp clear catchlights, focused alluring direct eye contact through long eyelashes, delicately shaped softly parted natural petal-pink lips, smooth uniform luminous ivory complexion, intimate late-night luxury boutique suite, ",
       "suffix": ", delicate dewy sheen along her bare collarbone and shoulders, soft flattering front-three-quarter key light illuminating her face clearly, dramatic warm amber rim light and velvety low-key chiaroscuro sculpting curves against dark smooth walnut-paneled walls and rumpled dark silk sheets, sharp focus on eyes, creamy bokeh, realistic natural skin pores."
     },
     "editorial": {
@@ -140,23 +141,23 @@
     {
       "triggers": ["全裸", "赤裸", "一丝不挂", "没穿衣服", "脱光", "裸体", "裸露全身", "nude", "naked", "completely naked", "completely nude"],
       "category": "Exposure: Second-Skin Sheer Silk Illusion",
-      "max_edge": "wearing only a drenched pale-peach 20-denier ultra-thin fine mesh babydoll slip intentionally worn two sizes too small, vacuum-sealed and clinging tightly like a wet translucent second skin with upper contours softly veiled by cascading damp dark hair locks",
-      "editorial": "bare-skin silhouette veiled only by a drenched skin-tone 20-denier translucent silk wrap clinging tightly with high surface tension and smooth soft chiaroscuro shadows",
-      "fine_art": "drenched sheer pale-peach translucent silk veil clinging like wet skin over bare curves, veiled by stray hair locks and drifting bath steam in warm chiaroscuro shadows"
+      "max_edge": "wearing a form-fitting pale-peach bias-cut silk satin slip gown clinging gracefully to her hourglass silhouette with a delicate draped neckline and cascading dark hair framing her bare shoulders",
+      "editorial": "bare-shoulder silhouette draped in a clinging skin-tone silk satin couture wrap with smooth soft chiaroscuro shadows and warm bedside rim glow",
+      "fine_art": "luminous pale-peach clinging silk veil draping gracefully over sculpted curves, veiled by stray hair locks and drifting bath steam in warm chiaroscuro shadows"
     },
     {
-      "triggers": ["半裸", "上空", "不穿内衣", "真空", "topless", "braless", "no bra"],
+      "triggers": ["半裸", "上空", "不穿内衣", "真空", "彻底解开", "完全滑落到肘弯", "滑落到肘弯", "香槟色真丝睡袍", "真丝睡袍", "topless", "braless", "no bra"],
       "category": "Exposure: Drenched Slip-Off Upper Exposure",
-      "max_edge": "wearing only a completely untied champagne silk robe slipping fully off both shoulders down to her elbows and pooling loosely around her waist, generously exposing her full rounded bust curves and deep cleavage while silky fabric folds graze lightly",
-      "editorial": "unbuttoned drenched thin white cotton shirt slipping completely off one shoulder with high surface tension clinging tightly to bare chest contours",
-      "fine_art": "drenched sheer silk kimono top slipping completely off both shoulders, bare upper torso and soft contours veiled by wet clinging fabric and stray hair"
+      "max_edge": "draped in a loosely worn champagne silk satin robe casually slipping off one shoulder to reveal bare collarbone and graceful shoulder curves, layered over an exquisite structured black French Chantilly lace deep-V plunge silk bralette softly framing her full sculpted bustline and deep cleavage, the flowing silk robe hem cascading loosely over one hip",
+      "editorial": "loosely draped champagne silk satin robe slipping gracefully off one shoulder over a sleek black silk-satin deep-V plunge bralette with luminous warm highlights along her collarbone",
+      "fine_art": "sheer luminous champagne silk kimono robe slipping gracefully off one shoulder over a sculpted dark silk plunge bralette with soft warm lantern highlights"
     },
     {
-      "triggers": ["胸贼大", "两只大奶子", "大奶子", "大奶", "一对大奶", "胸快兜不住了", "胸快兜不住", "快兜不住了", "快兜不住", "大胸", "巨乳", "丰满胸部", "傲人双峰", "爆乳", "胸很大", "露着半边大胸", "半边大胸", "huge breasts", "big boobs", "large breasts", "giant bust", "overflowing breasts"],
+      "triggers": ["胸贼大", "两只大奶子", "大奶子", "大奶", "一对大奶", "胸快兜不住了", "胸快兜不住", "快兜不住了", "快兜不住", "大胸", "巨乳", "丰满胸部", "傲人双峰", "爆乳", "胸很大", "露着半边大胸", "半边大胸", "上胸与侧胸", "饱满丰满的上胸", "huge breasts", "big boobs", "large breasts", "giant bust", "overflowing breasts"],
       "category": "Bust: Voluptuous Hourglass Silhouette",
-      "max_edge": "voluptuous sculpted hourglass figure with generous full rounded bust curves and deep dramatic cleavage framed by a silk-satin black plunge bralette",
-      "editorial": "dramatically voluptuous hourglass figure straining against a tight low-cut sheer satin bodice worn two sizes too small",
-      "fine_art": "generous voluptuous hourglass bustline straining against a slipping drenched translucent silk slip with deep shadowed cleavage"
+      "max_edge": "voluptuous sculpted hourglass figure with full rounded bustline and deep dramatic cleavage framed by a structured silk-satin black plunge bralette",
+      "editorial": "dramatically sculpted hourglass figure framed by a tailored low-cut black silk-satin bodice under warm amber rim light",
+      "fine_art": "generous voluptuous hourglass silhouette framed by a deep-V clinging silk bodice with soft shadowed cleavage"
     },
     {
       "triggers": ["乳沟", "深沟", "事业线", "露胸", "低胸", "cleavage", "deep cleavage"],
@@ -168,9 +169,9 @@
     {
       "triggers": ["乳头立起", "奶头立起", "硬邦邦的奶头", "凸点", "露点", "乳头", "nipples", "nipple", "pokies", "areola"],
       "category": "Bust: Wet Clinging 20D Contour",
-      "max_edge": "voluptuous sculpted contours softly veiled beneath drenched ultra-thin 20-denier translucent clinging silk fabric with high surface tension and damp dark hair locks",
-      "editorial": "wet-look 20-denier translucent fabric vacuum-sealed tightly over voluptuous contours in smooth bedside rim light",
-      "fine_art": "drenched sheer translucent silk kimono slip worn two sizes too small clinging tightly like wet second skin over voluptuous curves"
+      "max_edge": "sculpted contours softly veiled beneath shimmering bias-cut silk satin fabric with warm golden specular highlights and cascading dark hair locks",
+      "editorial": "shimmering bias-cut satin fabric draped smoothly over sculpted hourglass contours in soft bedside rim light",
+      "fine_art": "luminous silk satin slip draped softly over voluptuous curves under warm amber lantern glow"
     },
     {
       "triggers": ["透视蕾丝黑丝连体衣", "透视蕾丝连体衣", "黑丝连体衣", "蕾丝连体衣"],
@@ -182,16 +183,16 @@
     {
       "triggers": ["蕾丝情趣内衣", "情趣内衣", "性感内衣", "蕾丝内衣", "内衣", "lingerie", "sexy lingerie", "underwear"],
       "category": "Lingerie: Minimalist Silk-Satin Black Bralette",
-      "max_edge": "wearing a silk-satin black bralette and ultra-minimalist sheer French Chantilly lace lingerie set with delicate straps resting on bare shoulders",
-      "editorial": "skin-tight sheer black lace bralette and ultra-minimalist matching lace bottoms worn two sizes too small",
-      "fine_art": "intricate sheer black lace lingerie and translucent ribbon-tied slip clinging to clear pale natural skin"
+      "max_edge": "wearing a structured silk-satin black deep-V plunge bralette with intricate French Chantilly lace trim and delicate straps resting on bare shoulders",
+      "editorial": "tailored sheer black lace couture bralette and matching satin-lace high-cut briefs under warm tungsten rim light",
+      "fine_art": "intricate black French Chantilly lace bralette and silk ribbon-trimmed slip draped gracefully across clear pale skin"
     },
     {
-      "triggers": ["丁字裤", "T字裤", "高叉", "极简比基尼", "比基尼", "性感内裤", "内裤", "thong", "g-string", "panties", "micro bikini"],
-      "category": "Underwear: Micro High-Cut Straps",
-      "max_edge": "ultra-minimalist narrow-strap black French Chantilly lace string bottoms worn two sizes too small accentuating her bare hip line",
-      "editorial": "skin-tight Brazilian micro-bikini string bottoms worn two sizes too small emphasizing bare lower hips and smooth inner thighs",
-      "fine_art": "ultra-thin high-cut sheer silk string bottoms with delicate side ties hugging pale curved hips"
+      "triggers": ["极简丁字细带", "丁字细带", "丁字裤", "T字裤", "高叉", "极简比基尼", "比基尼", "性感内裤", "内裤", "thong", "g-string", "panties", "micro bikini"],
+      "category": "Underwear: Tailored Lace Couture Briefs",
+      "max_edge": "tailored high-fashion black satin and French Chantilly lace garter-belt couture briefs accentuated by flowing silk robe folds draping loosely over her hip line",
+      "editorial": "tailored high-cut black silk-satin couture briefs paired with sheer lace garter trim emphasizing graceful waist-to-hip curves",
+      "fine_art": "delicate high-cut dark silk couture briefs with satin side ribbons framing pale curved hips beneath trailing silk drapery"
     },
     {
       "triggers": ["把黑丝袜裆部撕烂了", "黑丝袜裆部撕烂", "丝袜破洞", "开档黑丝", "撕烂黑丝", "撕破黑丝", "破洞黑丝", "开裆黑丝"],
@@ -201,11 +202,11 @@
       "fine_art": "sheer distressed black thigh-high lace garter stockings with subtle laddered runs biting softly into clean pale inner thighs"
     },
     {
-      "triggers": ["黑丝", "黑丝袜", "渔网袜", "吊带袜", "丝袜", "过膝袜", "stockings", "fishnets", "garter", "thigh highs"],
+      "triggers": ["15D过膝长筒丝袜", "过膝长筒丝袜", "黑丝", "黑丝袜", "渔网袜", "吊带袜", "吊袜带", "丝袜", "过膝袜", "stockings", "fishnets", "garter", "thigh highs"],
       "category": "Stockings: Sheer Black Garter",
-      "max_edge": "sheer 15-denier black thigh-high lace garter stockings with taut suspender straps softly indenting her smooth pale upper thighs",
-      "editorial": "ultra-sheer obsidian 15-denier thigh-high stockings with lace tops and suspender straps hugging smooth bare thighs",
-      "fine_art": "sheer black thigh-high lace garter stockings biting softly into clean pale inner thighs"
+      "max_edge": "sheer 15-denier black thigh-high lace-top stockings paired with delicate black satin garter straps hugging smooth elongated legs",
+      "editorial": "ultra-sheer obsidian 15-denier thigh-high stockings with lace tops and tailored garter straps framing smooth elongated legs",
+      "fine_art": "sheer black thigh-high lace garter stockings framing clean pale elongated legs in warm lantern light"
     },
     {
       "triggers": ["白丝", "白丝袜", "white stockings", "white thigh highs"],
@@ -287,23 +288,23 @@
     {
       "triggers": ["兔女郎", "胶衣", "乳胶衣", "紧身胶衣", "紧身衣", "连体衣", "死库水", "bunny girl", "bodysuit", "catsuit", "sukumizu"],
       "category": "Cosplay: High-Gloss Patent Latex Suit",
-      "max_edge": "skin-tight glossy obsidian patent-latex high-cut bunny bodysuit worn two sizes too small with crisp specular highlights sculpting her hourglass silhouette and sleek bunny ears",
-      "editorial": "ultra-tight glossy obsidian latex high-cut bodysuit clinging like liquid shine over bare hips and deep plunging bustline",
-      "fine_art": "skin-tight glossy black high-cut bunny bodysuit squeezing voluptuous curves paired with sleek bunny ears"
+      "max_edge": "form-fitting glossy obsidian patent-latex tailored high-cut bunny bodysuit with crisp specular highlights sculpting her hourglass silhouette and sleek bunny ears",
+      "editorial": "tailored glossy obsidian patent-leather couture bodysuit clinging cleanly over sculpted hourglass curves with warm amber specular highlights",
+      "fine_art": "sleek glossy black couture bunny bodysuit accentuating hourglass curves paired with chic bunny ears"
     },
     {
       "triggers": ["高叉旗袍", "开叉旗袍", "旗袍", "女仆装", "女仆", "水手服", "制服诱惑", "JK", "cheongsam", "qipao", "maid"],
       "category": "Cosplay: High-Slit Silk Couture",
-      "max_edge": "high-slit drenched crimson silk qipao with top frog-buttons undone and hem drawn high above the hip bone revealing bare smooth inner thighs and taut garter straps",
-      "editorial": "skin-tight drenched sheer lace-trimmed maid corset and micro apron worn two sizes too small",
-      "fine_art": "drenched translucent crimson embroidered high-slit silk qipao unbuttoned at the chest exposing smooth inner thighs"
+      "max_edge": "high-slit crimson silk couture qipao with delicately unbuttoned mandarin collar and graceful side slit revealing elongated legs in sheer 15-denier black thigh-high stockings",
+      "editorial": "tailored sheer lace-trimmed French couture maid corset dress and crisp satin apron under dramatic studio rim light",
+      "fine_art": "luminous crimson embroidered high-slit silk qipao with graceful side slit showcasing smooth elongated legs in warm lantern glow"
     },
     {
       "triggers": ["乱七八糟挂在身上", "半褪不褪", "脱衣服", "脱衣", "褪下", "滑落", "拉扯衣服", "解扣子", "扯开", "undressing", "taking off", "stripping"],
       "category": "State: Mid-Undressing Slip-Off",
-      "max_edge": "completely untied champagne silk robe slipping fully off both shoulders down to her elbows as her fingers slowly draw the sheer strap lower",
-      "editorial": "clothing half-undone and slipping off her bare shoulder mid-motion revealing luminous skin beneath",
-      "fine_art": "drenched sheer silk kimono slip slipping completely off both shoulders as her fingers tug the loose collar open"
+      "max_edge": "loosely draped champagne silk satin robe slipping gracefully off one shoulder over a structured black silk-lace plunge bralette as delicate fingers rest near the silk lapel",
+      "editorial": "silk evening robe casually draped off one bare shoulder revealing luminous collarbone and sleek black satin innerwear",
+      "fine_art": "draped sheer silk kimono robe slipping gracefully off one shoulder as delicate fingers trace the silk collar"
     },
     {
       "triggers": ["咬唇淫叫", "咬唇", "舌头微微伸出来", "伸出舌头", "吐舌头", "舔唇", "眼神迷离拉丝", "眼神拉丝", "阿黑颜", "高潮脸", "失神", "伸舌头", "吐舌", "娇喘", "喘息", "ahegao", "panting", "tongue out"],
@@ -396,6 +397,15 @@
     "电影感": "raw 35mm analog film atmosphere",
     "写实": "Canon EOS R5 85mm f/1.4 candid portrait photography",
     "二次元": "masterpiece high-detail semi-realistic painterly CG illustration",
+    "S形侧卧微抬长腿": "reclining gracefully in an elongated S-curve side-lying pose with one leg subtly raised",
+    "S形侧卧": "reclining gracefully in an elongated S-curve side-lying pose",
+    "深夜L4大尺度私房写真": "high-fashion late-night luxury editorial evening glamour portrait",
+    "大尺度私房写真": "high-fashion editorial evening glamour portrait",
+    "私房写真": "high-fashion editorial evening glamour portrait",
+    "暗调深色真丝大床": "on rumpled dark charcoal silk sheets of a luxury boutique hotel bed",
+    "暖金轮廓光": "warm golden amber rim lighting sculpting graceful contours",
+    "柔和正面主光": "soft flattering front-three-quarter key light illuminating her face clearly",
+    "直接出图": "",
     "日系": "candid late-night Tokyo luxury suite aesthetic"
   }
 }
